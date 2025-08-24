@@ -1,0 +1,2 @@
+# slotMachine-Game
+Javascript project
